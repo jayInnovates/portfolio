@@ -5,7 +5,7 @@ class PortfolioEnhancements {
     }
 
     init() {
-        this.addResumeDownload();
+        // Resume download is handled in script.js (opens myResume.pdf)
         this.addLazyLoading();
         this.addScrollAnimations();
         this.addThemeToggle();

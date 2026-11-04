@@ -4,169 +4,180 @@ class ProjectModals {
         this.currentModal = null;
         this.projectData = [
             {
-                id: 'self-balancing-robot',
-                title: 'Self-Balancing Robot',
-                icon: 'fas fa-balance-scale',
-                image: 'SBT.jpeg',
-                description: 'MultiWii firmware-based project demonstrating advanced control systems and precise sensor integration for autonomous balancing.',
-                fullDescription: 'This project showcases the implementation of a self-balancing robot using MultiWii firmware. The system employs advanced PID control algorithms, gyroscope and accelerometer sensors for real-time balance correction. The robot maintains perfect balance while navigating various terrains and can be controlled remotely via smartphone integration.',
-                technologies: ['Arduino', 'Control Systems', 'Sensors', 'MultiWii', 'PID Control', 'IMU', 'Motor Control'],
-                features: [
-                    'Real-time balance correction using 6-DOF IMU sensors',
-                    'Advanced PID control algorithm with auto-tuning',
-                    'Remote control via smartphone app with live telemetry',
-                    'Autonomous navigation with GPS waypoint following',
-                    'Obstacle detection using ultrasonic sensors',
-                    'Battery monitoring and low-power mode',
-                    'Data logging for performance analysis'
+                "id": "vani",
+                "title": "Project VANI – Expressive Humanoid Head",
+                "icon": "fas fa-robot",
+                "status": "In Progress",
+                "description": "31-DOF open-source humanoid head that drives expression, gaze and neck motion from one emotional-intent model.",
+                "fullDescription": "An independent project: a 31-DOF open-source humanoid head (27 face + 4 neck) in which expression, gaze and neck motion all come from a single emotional-intent model. Mechanical CAD is done in Fusion 360, the control stack runs on an ESP32-S3 with PCA9685 servo drivers at a 200 Hz loop, and a Jetson Orin Nano handles real-time perception. A Three.js digital twin mirrors all 31 DOF. Next: a user study on how legible the expressions are.",
+                "technologies": [
+                    "ESP32-S3",
+                    "PCA9685",
+                    "Jetson Orin Nano",
+                    "Fusion 360",
+                    "Three.js",
+                    "HRI"
                 ],
-                challenges: [
-                    'Implementing stable PID control for dynamic balancing',
-                    'Sensor fusion for accurate orientation estimation',
-                    'Motor control optimization for smooth operation',
-                    'Real-time processing with minimal latency'
+                "features": [
+                    "31 DOF: 27 face + 4 neck",
+                    "Four-bar linkage jaw and 4-DOF neck designed in Fusion 360",
+                    "ESP32-S3 + PCA9685 control loop at 200 Hz",
+                    "Jetson Orin Nano for real-time perception",
+                    "Three.js digital twin with FACS presets, gaze-follow and lip-sync",
+                    "User study on emotion legibility being designed"
                 ],
-                specifications: {
-                    'Microcontroller': 'Arduino Uno R3',
-                    'Sensors': 'MPU6050 6-DOF IMU',
-                    'Motors': 'DC Geared Motors with Encoders',
-                    'Battery': '7.4V 2200mAh Li-Po',
-                    'Communication': 'HC-05 Bluetooth Module',
-                    'Weight': '1.2 kg',
-                    'Max Speed': '2 m/s'
-                },
-                github: 'https://github.com/jayvishwakarma',
-                demo: '#',
-                status: 'Completed'
+                "github": "",
+                "demo": "https://drive.google.com/file/d/1R_C3ZCTyDarFfkCss0DL-TyMNPqjbkKE/view"
             },
             {
-                id: 'drone-flag-hosting',
-                title: 'Drone Flag Hosting with Locking Mechanism',
-                icon: 'fas fa-flag',
-                image: 'drone.jpeg',
-                description: 'Advanced drone system designed for flag hosting operations with precision locking mechanism and stable flight control for ceremonial and display purposes.',
-                fullDescription: 'This innovative drone project features a sophisticated flag hosting system with precision locking mechanism. Designed for ceremonial events and patriotic displays, the drone can autonomously deploy and secure flags while maintaining stable flight patterns. The system includes GPS positioning, wind compensation, and fail-safe mechanisms for reliable operation.',
-                technologies: ['Drone Technology', 'Mechanical Design', 'Flight Control', 'GPS Navigation', 'Servo Control', 'Stabilization'],
-                features: [
-                    'Precision flag deployment and locking mechanism',
-                    'GPS-guided autonomous positioning',
-                    'Wind compensation algorithms for stable hovering',
-                    'Remote control with live video feed',
-                    'Fail-safe automatic landing system',
-                    'Battery monitoring with return-to-home feature',
-                    'Ceremonial flight patterns programming'
+                "id": "cobot-twin",
+                "title": "Cobot Digital Twin (IIT Delhi)",
+                "icon": "fas fa-cogs",
+                "status": "Completed",
+                "description": "Open-source ROS 2 / Gazebo digital twin of the Addverb Synchro 5 six-DOF cobot with PID position, velocity and effort control.",
+                "fullDescription": "Built during my project internship at IIT Delhi (Dec 2025 – Jan 2026) under Dr. Shubhendu Bhasin. An open-source ROS 2 Humble / Gazebo digital twin of the Addverb Synchro 5 six-DOF collaborative robot, with a control architecture that mirrors the physical hardware. Three isolated control modes (PID position, velocity and effort) are exposed over a standard ROS 2 interface, and the repository has a reproducible setup. Next step: gravity compensation and computed-torque control.",
+                "technologies": [
+                    "ROS 2 Humble",
+                    "Gazebo",
+                    "Python",
+                    "Control Systems"
                 ],
-                challenges: [
-                    'Designing lightweight yet robust locking mechanism',
-                    'Implementing wind-resistant flight control',
-                    'Balancing payload weight with flight stability',
-                    'Ensuring reliable flag deployment in various conditions'
+                "features": [
+                    "Six-DOF Addverb Synchro 5 model in Gazebo",
+                    "PID position, velocity and effort control modes",
+                    "Standard ROS 2 Float64MultiArray interface",
+                    "Open source with reproducible setup"
                 ],
-                specifications: {
-                    'Frame': 'Custom Carbon Fiber Quadcopter',
-                    'Flight Controller': 'Pixhawk 4 with ArduPilot',
-                    'Motors': '4x Brushless 2212 920KV',
-                    'Propellers': '10x4.5 Carbon Fiber',
-                    'Battery': '4S 5000mAh Li-Po',
-                    'Payload Capacity': '500g',
-                    'Flight Time': '15-20 minutes',
-                    'Control Range': '2km'
-                },
-                github: 'https://github.com/jayvishwakarma',
-                demo: '#',
-                status: 'Completed'
+                "github": "https://github.com/jayInnovates/cobot_digital_twin",
+                "demo": ""
             },
             {
-                id: 'ai-drone-swarm',
-                title: 'Autonomous AI Drone Swarm',
-                icon: 'fas fa-drone',
-                description: 'Cutting-edge project showcasing decentralized intelligence in swarm robotics with coordinated autonomous behavior.',
-                fullDescription: 'An advanced swarm robotics project featuring multiple autonomous drones that coordinate their actions through decentralized AI algorithms. The system demonstrates emergent behavior, formation flying, and collaborative task execution.',
-                technologies: ['Swarm AI', 'Autonomous Systems', 'Coordination', 'Multi-Agent Systems', 'ROS'],
-                features: [
-                    'Decentralized swarm intelligence',
-                    'Formation flying capabilities',
-                    'Collaborative task execution',
-                    'Emergency response protocols',
-                    'Real-time inter-drone communication'
+                "id": "aetherbridge",
+                "title": "AetherBridge Voice Gateway (SIH 2026)",
+                "icon": "fas fa-broadcast-tower",
+                "status": "Completed",
+                "description": "Raspberry Pi 5 gateway carrying two-way voice between an unmodified handheld radio and a remote console over UDP.",
+                "fullDescription": "Smart India Hackathon 2026, hardware category, team of six with Dr. Koushik Guha as mentor. I was the hardware and RF lead for a Raspberry Pi 5 gateway that carries two-way voice between an unmodified handheld radio and a remote operations console over UDP. PTT is keyed through an optocoupler, and an isolated two-ground-net interface stops the shared MIC−/PTT pin from keying the radio.",
+                "technologies": [
+                    "Raspberry Pi 5",
+                    "RF",
+                    "Audio interfacing",
+                    "UDP"
                 ],
-                github: '#',
-                demo: '#',
-                status: 'Completed'
+                "features": [
+                    "Two-way radio-to-console voice over UDP",
+                    "Optocoupler PTT keying",
+                    "Isolated two-ground-net radio interface",
+                    "Works with an unmodified handheld radio"
+                ],
+                "github": "",
+                "demo": "https://youtu.be/tkqCo-wn2p8"
             },
             {
-                id: 'raspberry-pi-cyberdeck',
-                title: 'Raspberry Pi 5 Cyberdeck',
-                icon: 'fas fa-laptop',
-                image: 'images/cyberdeck.png',
-                description: 'Innovative cyberdeck system integrating neuro-adaptive AI features with advanced hardware-software interfaces.',
-                fullDescription: 'A futuristic cyberdeck built around the Raspberry Pi 5, featuring custom hardware interfaces, AI-powered assistance, and a unique cyberpunk aesthetic. The system includes custom PCB designs, 3D-printed enclosures, and advanced cooling solutions for optimal performance.',
-                technologies: ['Raspberry Pi', 'Neuro-AI', 'Custom Hardware', 'PCB Design', '3D Printing', 'Linux'],
-                features: [
-                    'Custom mechanical keyboard with RGB backlighting',
-                    'AI-powered voice assistant integration',
-                    'Multi-display setup with OLED status screens',
-                    'Custom cooling system with temperature monitoring',
-                    'Modular expansion ports for additional hardware',
-                    'Cyberpunk-inspired LED lighting effects',
-                    'Portable battery system with fast charging'
+                "id": "drone-flag",
+                "title": "Drone-based Flag Hoisting System",
+                "icon": "fas fa-flag",
+                "status": "Completed",
+                "description": "Quadcopter that carried the national flag to the Independence Day 2025 ceremony and unfurled it on command.",
+                "fullDescription": "On 15 August 2025 a quadcopter carried a furled national flag from the campus library at National Institute of Technology Silchar to the Independence Day celebration and unfurled it over the crowd. Under Dr. Wasim Arif, I built the electronics and the release mechanism: a servo latch driven by an ESP8266 that reads one value from Firebase over Wi-Fi (0 = locked, 1 = release). Teammates flew the drone.",
+                "technologies": [
+                    "ESP8266",
+                    "Firebase",
+                    "Servo",
+                    "Drones"
                 ],
-                challenges: [
-                    'Designing compact yet powerful cooling solution',
-                    'Integrating multiple displays in limited space',
-                    'Optimizing power consumption for portability',
-                    'Creating robust custom PCB layouts'
+                "features": [
+                    "Servo latch release mechanism",
+                    "ESP8266 reading a Firebase Realtime Database value over Wi-Fi",
+                    "Bench tests and night release rehearsals before the event",
+                    "Flown on Independence Day 2025"
                 ],
-                specifications: {
-                    'Main Board': 'Raspberry Pi 5 8GB',
-                    'Display': '7" IPS Touchscreen + 2x OLED',
-                    'Storage': '1TB NVMe SSD',
-                    'Keyboard': 'Custom 60% Mechanical',
-                    'Battery': '20000mAh Power Bank',
-                    'Connectivity': 'WiFi 6, Bluetooth 5.2, Ethernet',
-                    'Weight': '2.5kg',
-                    'Dimensions': '35x25x8cm'
-                },
-                github: 'https://github.com/jayvishwakarma',
-                demo: 'https://youtu.be/hf2gpGZQ-Eo?si=twky6fu64yCMJGAE',
-                status: 'Completed'
+                "github": "https://github.com/jayInnovates/drone-flag-hoisting",
+                "demo": ""
             },
             {
-                id: 'iot-water-pump',
-                title: 'IoT Water Pump System',
-                icon: 'fas fa-tint',
-                image: 'iotpump.png',
-                description: 'NodeMCU-based precision flow control system with Firebase monitoring and real-time data analytics.',
-                fullDescription: 'A comprehensive IoT solution for automated water management featuring precision flow control, real-time monitoring, and cloud-based analytics. The system includes mobile app integration, automated scheduling, and predictive maintenance capabilities.',
-                technologies: ['NodeMCU', 'Firebase', 'IoT', 'Mobile App', 'Cloud Analytics', 'Sensor Integration'],
-                features: [
-                    'Real-time flow rate and pressure monitoring',
-                    'Automated pump control based on soil moisture',
-                    'Mobile app for remote monitoring and control',
-                    'Cloud-based data analytics and reporting',
-                    'Predictive maintenance alerts',
-                    'Energy consumption optimization',
-                    'Multi-zone irrigation support'
+                "id": "dialysis",
+                "title": "Dialysis Blood-Flow Monitoring Electronics",
+                "icon": "fas fa-heartbeat",
+                "status": "Completed",
+                "description": "Sensing and actuation electronics for a dialysis-monitoring prototype: nine sensor types plus pump control.",
+                "fullDescription": "Project internship with the Nephrocare India and National Institute of Technology Silchar joint programme (Jun – Aug 2025), electronics team under Dr. Koushik Guha. I built the sensing and actuation electronics for a dialysis blood-flow monitoring prototype, integrating nine sensor types with motor-pump control on Arduino and Raspberry Pi, and delivered the data-acquisition layer that the software team used for the monitoring dashboard.",
+                "technologies": [
+                    "Arduino",
+                    "Raspberry Pi",
+                    "Sensors",
+                    "Instrumentation"
                 ],
-                challenges: [
-                    'Ensuring reliable wireless connectivity in outdoor environments',
-                    'Implementing accurate flow measurement algorithms',
-                    'Designing weather-resistant sensor enclosures',
-                    'Optimizing power consumption for battery operation'
+                "features": [
+                    "Nine sensor types: pH, conductivity, turbidity, flow rate, level, current, temperature, humidity",
+                    "Motor-pump control",
+                    "Data-acquisition layer feeding a Firebase-backed dashboard"
                 ],
-                specifications: {
-                    'Microcontroller': 'NodeMCU ESP8266',
-                    'Sensors': 'Flow, Pressure, Soil Moisture, Temperature',
-                    'Communication': 'WiFi 802.11n',
-                    'Database': 'Firebase Realtime Database',
-                    'Power': '12V Solar Panel + Battery Backup',
-                    'Pump Rating': '1HP Submersible',
-                    'Flow Range': '0-100 L/min',
-                    'Operating Range': '500m WiFi'
-                },
-                github: 'https://github.com/jayvishwakarma',
-                demo: '#',
-                status: 'Completed'
+                "github": "",
+                "demo": ""
+            },
+            {
+                "id": "self-balancing",
+                "title": "Self-Balancing Robot",
+                "icon": "fas fa-balance-scale",
+                "status": "Completed",
+                "description": "Two-wheeled inverted-pendulum robot on MultiWii firmware, with a custom PCB and remote control.",
+                "fullDescription": "A two-wheeled self-balancing robot that keeps itself upright like an inverted pendulum, using gyroscope feedback and stepper-motor control on MultiWii firmware. Built on a custom PCB with NEMA 17 motors, Bluetooth remote control and a LiPo battery. The public build write-up reached 50K+ views.",
+                "technologies": [
+                    "MultiWii",
+                    "Control Systems",
+                    "IMU",
+                    "Stepper Motors"
+                ],
+                "features": [
+                    "Balances on two wheels using IMU feedback",
+                    "Custom PCB with NEMA 17 stepper motors",
+                    "Bluetooth (HC-05) remote control",
+                    "Battery powered, compact MDF frame"
+                ],
+                "github": "https://github.com/jayInnovates/self-balancing-robot",
+                "demo": "https://youtube.com/shorts/ZbVEm4NNLLs"
+            },
+            {
+                "id": "cyberdeck",
+                "title": "Raspberry Pi 5 Cyberdeck",
+                "icon": "fas fa-laptop",
+                "status": "Completed",
+                "description": "Portable rugged command station built on a Raspberry Pi 5 with a 7\" touchscreen and an OLED status display.",
+                "fullDescription": "A minimalist, portable command station built on a Raspberry Pi 5 inside a rugged case, with the 7-inch Raspberry Pi touch display, a 0.96-inch OLED for boot and system info, a mini keyboard and a USB hub. It works as a fully portable development environment.",
+                "technologies": [
+                    "Raspberry Pi 5",
+                    "Linux",
+                    "Hardware build"
+                ],
+                "features": [
+                    "Raspberry Pi 5 in a rugged case",
+                    "7\" touchscreen interface",
+                    "OLED with system information",
+                    "Portable development environment"
+                ],
+                "github": "https://github.com/jayInnovates/cyberdeck-pi5-rugged",
+                "demo": "https://youtu.be/hf2gpGZQ-Eo"
+            },
+            {
+                "id": "radar",
+                "title": "Arduino Radar System",
+                "icon": "fas fa-satellite-dish",
+                "status": "Completed",
+                "description": "Ultrasonic sensor on a servo that scans an area and shows detected objects on a Processing radar display.",
+                "fullDescription": "An Arduino Uno sweeps an HC-SR04 ultrasonic sensor on an SG90 servo, and a Processing sketch draws the detected objects on a radar-style screen in real time.",
+                "technologies": [
+                    "Arduino",
+                    "Ultrasonic Sensor",
+                    "Servo",
+                    "Processing"
+                ],
+                "features": [
+                    "Servo-swept ultrasonic scanning",
+                    "Real-time radar visualisation in Processing"
+                ],
+                "github": "https://github.com/jayInnovates/arduino-radar",
+                "demo": "https://youtube.com/shorts/Nq2yGhgC0b0"
             }
         ];
         
@@ -209,7 +220,7 @@ class ProjectModals {
                                 <i class="fab fa-github"></i> View Code
                             </a>
                             <a href="#" class="modal-btn demo-btn" target="_blank">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
+                                <i class="fas fa-play"></i> Demo / Video
                             </a>
                         </div>
                     </div>
@@ -291,8 +302,10 @@ class ProjectModals {
         });
         
         // Links
-        githubBtn.href = projectData.github;
-        demoBtn.href = projectData.demo;
+        githubBtn.href = projectData.github || '#';
+        githubBtn.style.display = projectData.github ? '' : 'none';
+        demoBtn.href = projectData.demo || '#';
+        demoBtn.style.display = projectData.demo ? '' : 'none';
         
         // Show modal
         modal.classList.add('active');
