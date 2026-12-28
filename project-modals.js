@@ -8,8 +8,8 @@ class ProjectModals {
                 "title": "Project VANI – Expressive Humanoid Head",
                 "icon": "fas fa-robot",
                 "status": "In Progress",
-                "description": "31-DOF open-source humanoid head that drives expression, gaze and neck motion from one emotional-intent model.",
-                "fullDescription": "An independent project: a 31-DOF open-source humanoid head (27 face + 4 neck) in which expression, gaze and neck motion all come from a single emotional-intent model. Mechanical CAD is done in Fusion 360, the control stack runs on an ESP32-S3 with PCA9685 servo drivers at a 200 Hz loop, and a Jetson Orin Nano handles real-time perception. A Three.js digital twin mirrors all 31 DOF. Next: a user study on how legible the expressions are.",
+                "description": "31-DOF open-source humanoid head designed to drive expression, gaze and neck motion from one emotional-intent model. CAD and digital twin done; hardware build next.",
+                "fullDescription": "An independent project: a 31-DOF open-source humanoid head (27 face + 4 neck) designed so that expression, gaze and neck motion all come from a single emotional-intent model. The mechanical CAD is done in Fusion 360, and a Three.js digital twin mirrors all 31 DOF. The planned control stack is an ESP32-S3 with PCA9685 servo drivers running a 200 Hz loop, with a Jetson Orin Nano for real-time perception. Next: 3D print and assemble the hardware, then run a user study on how legible the expressions are.",
                 "technologies": [
                     "ESP32-S3",
                     "PCA9685",
@@ -21,8 +21,8 @@ class ProjectModals {
                 "features": [
                     "31 DOF: 27 face + 4 neck",
                     "Four-bar linkage jaw and 4-DOF neck designed in Fusion 360",
-                    "ESP32-S3 + PCA9685 control loop at 200 Hz",
-                    "Jetson Orin Nano for real-time perception",
+                    "Planned: ESP32-S3 + PCA9685 control loop at 200 Hz",
+                    "Planned: Jetson Orin Nano for real-time perception",
                     "Three.js digital twin with FACS presets, gaze-follow and lip-sync",
                     "User study on emotion legibility being designed"
                 ],
